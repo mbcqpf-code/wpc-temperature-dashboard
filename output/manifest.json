@@ -2,48 +2,48 @@
   "offsets": [
     {
       "offset": 4,
-      "valid_date": "Thursday, December 03, 2026"
-    },
-    {
-      "offset": 5,
       "valid_date": "Friday, December 04, 2026"
     },
     {
-      "offset": 6,
+      "offset": 5,
       "valid_date": "Saturday, December 05, 2026"
     },
     {
-      "offset": 7,
+      "offset": 6,
       "valid_date": "Sunday, December 06, 2026"
     },
     {
-      "offset": 8,
+      "offset": 7,
       "valid_date": "Monday, December 07, 2026"
+    },
+    {
+      "offset": 8,
+      "valid_date": "Tuesday, December 08, 2026"
     }
   ],
   "min_offsets": [
     {
       "offset": 4,
-      "valid_date": "Thursday, December 03, 2026"
-    },
-    {
-      "offset": 5,
       "valid_date": "Friday, December 04, 2026"
     },
     {
-      "offset": 6,
+      "offset": 5,
       "valid_date": "Saturday, December 05, 2026"
     },
     {
-      "offset": 7,
+      "offset": 6,
       "valid_date": "Sunday, December 06, 2026"
     },
     {
-      "offset": 8,
+      "offset": 7,
       "valid_date": "Monday, December 07, 2026"
+    },
+    {
+      "offset": 8,
+      "valid_date": "Tuesday, December 08, 2026"
     }
   ],
-  "run_timestamp": "2026-11-30 10:38z",
-  "nbm_init": "2026-11-30 01z",
-  "global_init": "2026-11-29 12:00"
+  "run_timestamp": "2026-12-01 03:01z",
+  "nbm_init": "2026-12-01 01z",
+  "global_init": "2026-11-30 12:00"
 }
