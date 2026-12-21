@@ -1,49 +1,49 @@
 {
   "offsets": [
     {
-      "offset": 4,
+      "offset": 3,
       "valid_date": "Thursday, December 24, 2026"
     },
     {
-      "offset": 5,
+      "offset": 4,
       "valid_date": "Friday, December 25, 2026"
     },
     {
-      "offset": 6,
+      "offset": 5,
       "valid_date": "Saturday, December 26, 2026"
     },
     {
-      "offset": 7,
+      "offset": 6,
       "valid_date": "Sunday, December 27, 2026"
     },
     {
-      "offset": 8,
+      "offset": 7,
       "valid_date": "Monday, December 28, 2026"
     }
   ],
   "min_offsets": [
     {
-      "offset": 4,
+      "offset": 3,
       "valid_date": "Thursday, December 24, 2026"
     },
     {
-      "offset": 5,
+      "offset": 4,
       "valid_date": "Friday, December 25, 2026"
     },
     {
-      "offset": 6,
+      "offset": 5,
       "valid_date": "Saturday, December 26, 2026"
     },
     {
-      "offset": 7,
+      "offset": 6,
       "valid_date": "Sunday, December 27, 2026"
     },
     {
-      "offset": 8,
+      "offset": 7,
       "valid_date": "Monday, December 28, 2026"
     }
   ],
-  "run_timestamp": "2026-12-21 07:56z",
-  "nbm_init": "2026-12-21 01z",
-  "global_init": "2026-12-20 12:00"
+  "run_timestamp": "2026-12-21 21:51z",
+  "nbm_init": "2026-12-21 13z",
+  "global_init": "2026-12-21 00:00"
 }
